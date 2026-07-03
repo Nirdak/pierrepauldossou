@@ -1,0 +1,284 @@
+/* ============================================
+   RESPONSIVE DESIGN - Pierre Paul DOSSOU
+   ============================================ */
+
+/* ========== TABLETS ========== */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 2.8rem;
+    }
+    
+    .hero-image-wrapper {
+        width: 320px;
+        height: 320px;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .about-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+}
+
+/* ========== MOBILE LARGE ========== */
+@media (max-width: 768px) {
+    /* Navbar */
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 320px;
+        height: 100vh;
+        background: var(--bg-secondary);
+        flex-direction: column;
+        justify-content: center;
+        padding: 60px 32px;
+        transition: right 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        border-left: 1px solid var(--border);
+        gap: 20px;
+    }
+    
+    .nav-menu.active {
+        right: 0;
+    }
+    
+    .nav-menu a {
+        font-size: 1.1rem;
+        padding: 8px 0;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    .btn-hire {
+        display: none;
+    }
+    
+    /* Hero */
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+    
+    .hero-title {
+        font-size: 2.4rem;
+    }
+    
+    .hero-typed-wrapper {
+        justify-content: center;
+        font-size: 1.4rem;
+        min-height: 48px;
+    }
+    
+    .hero-description {
+        margin: 0 auto 24px;
+        font-size: 0.95rem;
+    }
+    
+    .hero-social {
+        justify-content: center;
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+    }
+    
+    .hero-stats {
+        justify-content: center;
+        gap: 32px;
+        flex-wrap: wrap;
+    }
+    
+    .hero-image-wrapper {
+        width: 280px;
+        height: 280px;
+    }
+    
+    .stat-number {
+        font-size: 1.8rem;
+    }
+    
+    /* Services */
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .services-header h2 {
+        font-size: 2.2rem;
+    }
+    
+    /* About */
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+    
+    .about-image-wrapper {
+        position: static;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .about-content h2 {
+        font-size: 2.2rem;
+    }
+    
+    /* Projects */
+    .projects-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .projects-header h2 {
+        font-size: 2.2rem;
+    }
+    
+    /* Contact */
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .contact-info h2 {
+        font-size: 2.2rem;
+    }
+    
+    .contact-form {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-form-wrapper {
+        padding: 28px;
+    }
+    
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        text-align: center;
+    }
+    
+    .footer-brand p {
+        margin: 0 auto;
+    }
+    
+    .footer-links ul {
+        align-items: center;
+    }
+    
+    .footer-social-icons {
+        justify-content: center;
+    }
+}
+
+/* ========== MOBILE SMALL ========== */
+@media (max-width: 480px) {
+    .hero {
+        padding: 100px 16px 60px;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-typed-wrapper {
+        font-size: 1.1rem;
+        min-height: 40px;
+    }
+    
+    .hero-image-wrapper {
+        width: 220px;
+        height: 220px;
+    }
+    
+    .hero-stats {
+        gap: 20px;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .stat-label {
+        font-size: 0.7rem;
+    }
+    
+    .services-header h2 {
+        font-size: 1.8rem;
+    }
+    
+    .services-subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .service-card {
+        padding: 24px 18px;
+    }
+    
+    .service-card h3 {
+        font-size: 1.2rem;
+    }
+    
+    .about-content h2 {
+        font-size: 1.8rem;
+    }
+    
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .projects-header h2 {
+        font-size: 1.8rem;
+    }
+    
+    .projects-filters {
+        gap: 8px;
+    }
+    
+    .filter-btn {
+        padding: 6px 16px;
+        font-size: 0.75rem;
+    }
+    
+    .contact-info h2 {
+        font-size: 1.8rem;
+    }
+    
+    .contact-form-wrapper {
+        padding: 20px;
+    }
+    
+    .contact-item {
+        gap: 12px;
+    }
+    
+    .contact-item i {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+    }
+    
+    .footer {
+        padding: 40px 16px 24px;
+    }
+}

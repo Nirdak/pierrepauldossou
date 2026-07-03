@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Pierre Paul DOSSOU</title>
+    
+<!-- ===== FAVICON ===== -->
+    <!-- Favicon principal -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Favicon PNG (meilleure qualité) -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+    
+<!-- Apple Touch Icon (pour iOS) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Nirdak_COP</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html" class="active">About Me</a></li>
+                <li><a href="projects.html">Mes Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn-primary btn-hire">Engagez-moi</a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about-page">
+        <div class="about-container">
+            <div class="about-grid">
+                <!-- Version avec placeholder et image cachée -->
+<div class="about-image">
+    <div class="about-image-wrapper">
+        <img 
+            src="assets/images/about-photo.jpg" 
+            alt="Pierre Paul DOSSOU"
+            class="about-profile-img"
+            loading="lazy"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        >
+        <div class="about-image-placeholder" style="display:none;">
+            <span>📸</span>
+            <p>Photo de profil</p>
+        </div>
+    </div>
+</div>
+                
+                <!-- Right - Content -->
+                <div class="about-content">
+                    <p class="about-overline">QUI SUIS-JE ?</p>
+                    <h2>Pierre Paul DOSSOU</h2>
+                    <p class="about-description">
+                        Je suis un professionnel passionné par la création de solutions digitales innovantes. 
+                        Avec une double compétence en design et en développement, je mets un point d'honneur 
+                        à allier esthétique et performance dans chaque projet.
+                    </p>
+                    <p class="about-description">
+                        Fort de 5 années d'expérience dans les domaines du web, du design et de l'électronique, 
+                        j'accompagne mes clients dans la concrétisation de leurs idées, de la conception à la réalisation.
+                    </p>
+                    
+                    <!-- Timeline -->
+                    <div class="about-timeline">
+                        <h3>Mon parcours</h3>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2022</span>
+                            <p>Début en développement web</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2022</span>
+                            <p>Électronique et systèmes embarqués</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2023</span>
+                            <p>Formation en graphisme</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2024</span>
+                            <p>Spécialisation UI/UX Design</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2026</span>
+                            <p>Développeur Full Stack</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Skills Bars -->
+                    <div class="about-skills">
+                        <h3>Compétences</h3>
+                        
+                        <div class="skill-bar">
+                            <div class="skill-bar-info">
+                                <span>HTML</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-width="95"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-bar">
+                            <div class="skill-bar-info">
+                                <span>CSS</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-bar">
+                            <div class="skill-bar-info">
+                                <span>JavaScript</span>
+                                <span>60%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-width="60"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-bar">
+                            <div class="skill-bar-info">
+                                <span>Figma</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-bar">
+                            <div class="skill-bar-info">
+                                <span>Arduino</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-width="90"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-bar">
+                            <div class="skill-bar-info">
+                                <span>React</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-bar">
+                            <div class="skill-bar-info">
+                                <span>PHP</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- ============ FOOTER ============ -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-grid">
+            
+            <!-- Colonne 1 : Présentation -->
+            <div class="footer-col footer-col-brand">
+                <h3 class="footer-logo">Pierre Paul DOSSOU</h3>
+                <p class="footer-description">
+                    Ingénieur en électronique &amp; développeur web fullstack, 
+                    je conjugue mes compétences en conception de circuits embarqués (Arduino, ESP32) 
+                    avec le développement d'applications web modernes (PHP, JavaScript, Django). 
+                    Mon expertise duale me permet d'offrir des solutions complètes, de la domotique 
+                    aux plateformes digitales sur mesure.
+                </p>
+            </div>
+            
+            <!-- Colonne 2 : Menu -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Menu</h4>
+                <ul class="footer-links">
+                      <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="projects.html">Mes Projets</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Colonne 3 : Informations -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Informations</h4>
+                <ul class="footer-links">
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Mentions Légales</a></li>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+            
+            <!-- Colonne 4 : Contact & Réseaux -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Contact</h4>
+                <ul class="footer-contact-list">
+                    <ul class="footer-links">
+                    <li><a href="contact.html">(+229) 01 95 93 03 52</a></li>
+                    <li><a href="contact.html">contact@dossoupierre12.com</a></li>
+                </ul>
+                </ul>
+                
+                <div class="footer-social">
+                    <h4 class="footer-col-title">Réseaux Sociaux</h4>
+                    <div class="hero-social">
+                    <a href="https://www.linkedin.com/in/pierre-paul-dossou-6997722b6?utm_source=share_via&utm_content=profile&utm_medium=member_android" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Nirdak" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/pierre_paul_dossou?igsh=MTI4YTRqMDJpcTFwcg==" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                   <a href="https://wa.me/2290195930352" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>   
+                </div>
+                </div>
+            </div>
+            
+        </div>
+        
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <p>
+                Copyright © 2026 - Pierre Paul DOSSOU
+                <span class="footer-separator">|</span>
+                <a href="#">Mentions Légales</a>
+                <span class="footer-separator">|</span>
+                <a href="#">Politique de confidentialité</a>
+            </p>
+        </div>
+    </div>
+</footer>
+
+ <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
+</body>
+</html>

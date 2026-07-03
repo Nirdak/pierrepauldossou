@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Pierre Paul DOSSOU</title>
+
+<!-- ===== FAVICON ===== -->
+    <!-- Favicon principal -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Favicon PNG (meilleure qualité) -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+    
+    <!-- Apple Touch Icon (pour iOS) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Nirdak_COP</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Mes Projets</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn-primary btn-hire">Engagez-moi</a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact-page">
+        <div class="contact-container">
+            <div class="contact-grid">
+                <!-- Left - Info -->
+                <div class="contact-info">
+                    <p class="contact-overline">CONTACT</p>
+                    <h2>Parlons de votre projet</h2>
+                    <p class="contact-description">
+                        Vous avez un projet en tête ? N'hésitez pas à me contacter pour en discuter. 
+                        Je suis disponible pour des collaborations, des missions freelance ou des projets personnels.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>dossoupierre12@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+229 01 95 93 03 52</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>Cotonou, Bénin</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <a href="https://wa.me/2290195930352" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>+229 01 95 93 03 52</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right - Form -->
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="firstName">Prénom</label>
+                            <input type="text" id="firstName" placeholder="Votre prénom" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">Nom</label>
+                            <input type="text" id="lastName" placeholder="Votre nom" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="votre@email.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" placeholder="Sujet de votre message" required>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Votre message..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary btn-submit">
+                            Envoyer
+                            <i data-lucide="send"></i>
+                        </button>
+                        
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-grid">
+            
+            <!-- Colonne 1 : Présentation -->
+            <div class="footer-col footer-col-brand">
+                <h3 class="footer-logo">Pierre Paul DOSSOU</h3>
+                <p class="footer-description">
+                    Ingénieur en électronique &amp; développeur web fullstack, 
+                    je conjugue mes compétences en conception de circuits embarqués (Arduino, ESP32) 
+                    avec le développement d'applications web modernes (PHP, JavaScript, Django). 
+                    Mon expertise duale me permet d'offrir des solutions complètes, de la domotique 
+                    aux plateformes digitales sur mesure.
+                </p>
+            </div>
+            
+            <!-- Colonne 2 : Menu -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Menu</h4>
+                <ul class="footer-links">
+                      <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="projects.html">Mes Projets</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Colonne 3 : Informations -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Informations</h4>
+                <ul class="footer-links">
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Mentions Légales</a></li>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+            
+            <!-- Colonne 4 : Contact & Réseaux -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Contact</h4>
+                <ul class="footer-contact-list">
+                    <ul class="footer-links">
+                    <li><a href="contact.html">(+229) 01 95 93 03 52</a></li>
+                    <li><a href="contact.html">contact@dossoupierre12.com</a></li>
+                </ul>
+                </ul>
+                
+                <div class="footer-social">
+                    <h4 class="footer-col-title">Réseaux Sociaux</h4>
+                    <div class="hero-social">
+                    <a href="https://www.linkedin.com/in/pierre-paul-dossou-6997722b6?utm_source=share_via&utm_content=profile&utm_medium=member_android" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Nirdak" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/pierre_paul_dossou?igsh=MTI4YTRqMDJpcTFwcg==" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                   <a href="https://wa.me/2290195930352" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>  
+                </div>
+                </div>
+            </div>
+            
+        </div>
+        
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <p>
+                Copyright © 2026 - Pierre Paul DOSSOU
+                <span class="footer-separator">|</span>
+                <a href="#">Mentions Légales</a>
+                <span class="footer-separator">|</span>
+                <a href="#">Politique de confidentialité</a>
+            </p>
+        </div>
+    </div>
+</footer>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
+    <script src="js/contact.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Projets | Pierre Paul DOSSOU</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Nirdak_COP</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html" class="active">Mes Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn-primary btn-hire">Engagez-moi</a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section class="projects-page">
+        <div class="projects-container">
+            <!-- Header -->
+            <div class="projects-header">
+                <p class="projects-overline">MES RÉALISATIONS</p>
+                <h2>Mes Projets</h2>
+                <p class="projects-subtitle">
+                    Découvrez une sélection de mes projets les plus récents, allant du design 
+                    à l'électronique en passant par le développement web.
+                </p>
+            </div>
+            
+            <!-- Filters -->
+            <div class="projects-filters">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="uiux">UI/UX</button>
+                <button class="filter-btn" data-filter="graphisme">Graphisme</button>
+                <button class="filter-btn" data-filter="electronique">Électronique</button>
+            </div>
+            
+            <!-- ============ PROJECTS GRID AVEC IMAGES ============ -->
+            <div class="projects-grid">
+                
+                <!-- Projet 1 - Web -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="assets/images/projets/projet1.png" alt="Portfolio 2025" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Portfolio 2025</h3>
+                        <p>Site web portfolio moderne avec animations et design premium.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://www.aristidekocouvi.com/" class="btn-project"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="https://www.aristidekocouvi.com/" class="btn-project primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 2 - UI/UX -->
+                <div class="project-card" data-category="uiux">
+                    <div class="project-image">
+                        <img src="assets/images/projets/projet2.jpg" alt="App Mobile Santé" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>App Mobile Santé</h3>
+                        <p>Design UI/UX complet pour une application de suivi médical.</p>
+                        <div class="project-tech">
+                            <span>Figma</span>
+                            <span>Adobe XD</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-project"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn-project primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 3 - Graphisme -->
+                <div class="project-card" data-category="graphisme">
+                    <div class="project-image">
+                        <img src="assets/images/projets/projet3.jpg" alt="Identité Visuelle" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Identité Visuelle</h3>
+                        <p>Branding complet pour une startup innovante dans le secteur du digital.</p>
+                        <div class="project-tech">
+                            <span>Photoshop</span>
+                            <span>Illustrator</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-project"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn-project primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 4 - Électronique -->
+                <div class="project-card" data-category="electronique">
+                    <div class="project-image">
+                        <img src="assets/images/projets/projet4.jpg" alt="Système Domotique" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Système Domotique</h3>
+                        <p>Contrôle de maison connectée avec ESP32 et capteurs.</p>
+                        <div class="project-tech">
+                            <span>Arduino</span>
+                            <span>ESP32</span>
+                            <span>Python</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-project"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn-project primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 5 - Web -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="assets/images/projets/projet5.png" alt="E-commerce" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>E-commerce</h3>
+                        <p>Boutique en ligne avec panier et paiement sécurisé.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://nourrirlamour.com/" class="btn-project"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="https://nourrirlamour.com/" class="btn-project primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 6 - UI/UX -->
+                <div class="project-card" data-category="uiux">
+                    <div class="project-image">
+                        <img src="assets/images/projets/projet6.jpg" alt="Dashboard Admin" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Dashboard Admin</h3>
+                        <p>Interface d'administration moderne avec visualisation de données.</p>
+                        <div class="project-tech">
+                            <span>Figma</span>
+                            <span>React</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-project"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn-project primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 7 - Graphisme -->
+                <div class="project-card" data-category="graphisme">
+                    <div class="project-image">
+                        <img src="assets/images/projets/projet7.jpg" alt="Affiche Événement" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Affiche Événement</h3>
+                        <p>Création d'affiches pour festival culturel et concerts.</p>
+                        <div class="project-tech">
+                            <span>Illustrator</span>
+                            <span>Photoshop</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-project"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn-project primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 8 - Électronique -->
+                <div class="project-card" data-category="electronique">
+                    <div class="project-image">
+                        <img src="assets/images/projets/projet8.jpg" alt="Robot Suiveur" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Robot Suiveur</h3>
+                        <p>Robot autonome avec capteurs infrarouges et Arduino.</p>
+                        <div class="project-tech">
+                            <span>Arduino</span>
+                            <span>C++</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-project"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn-project primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-grid">
+            
+            <!-- Colonne 1 : Présentation -->
+            <div class="footer-col footer-col-brand">
+                <h3 class="footer-logo">Pierre Paul DOSSOU</h3>
+                <p class="footer-description">
+                    Ingénieur en électronique &amp; développeur web fullstack, 
+                    je conjugue mes compétences en conception de circuits embarqués (Arduino, ESP32) 
+                    avec le développement d'applications web modernes (PHP, JavaScript, Django). 
+                    Mon expertise duale me permet d'offrir des solutions complètes, de la domotique 
+                    aux plateformes digitales sur mesure.
+                </p>
+            </div>
+            
+            <!-- Colonne 2 : Menu -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Menu</h4>
+                <ul class="footer-links">
+                      <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="projects.html">Mes Projets</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Colonne 3 : Informations -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Informations</h4>
+                <ul class="footer-links">
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Mentions Légales</a></li>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+            
+            <!-- Colonne 4 : Contact & Réseaux -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Contact</h4>
+                <ul class="footer-contact-list">
+                    <ul class="footer-links">
+                    <li><a href="contact.html">(+229) 01 95 93 03 52</a></li>
+                    <li><a href="contact.html">contact@dossoupierre12.com</a></li>
+                </ul>
+                </ul>
+                
+                <div class="footer-social">
+                    <h4 class="footer-col-title">Réseaux Sociaux</h4>
+                    <div class="hero-social">
+                    <a href="https://www.linkedin.com/in/pierre-paul-dossou-6997722b6?utm_source=share_via&utm_content=profile&utm_medium=member_android" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Nirdak" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/pierre_paul_dossou?igsh=MTI4YTRqMDJpcTFwcg==" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                   <a href="https://wa.me/2290195930352" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>  
+                </div>
+                </div>
+            </div>
+            
+        </div>
+        
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <p>
+                Copyright © 2026 - Pierre Paul DOSSOU
+                <span class="footer-separator">|</span>
+                <a href="#">Mentions Légales</a>
+                <span class="footer-separator">|</span>
+                <a href="#">Politique de confidentialité</a>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
+    <script>
+        // Project filter
+        document.addEventListener('DOMContentLoaded', function() {
+            const filters = document.querySelectorAll('.filter-btn');
+            const projects = document.querySelectorAll('.project-card');
+            
+            filters.forEach(filter => {
+                filter.addEventListener('click', function() {
+                    filters.forEach(f => f.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    const filterValue = this.dataset.filter;
+                    
+                    projects.forEach(project => {
+                        if (filterValue === 'all' || project.dataset.category === filterValue) {
+                            project.style.display = 'block';
+                            project.style.animation = 'fadeIn 0.5s ease forwards';
+                        } else {
+                            project.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
